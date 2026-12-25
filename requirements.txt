@@ -1,0 +1,12 @@
+# --- For-Bot-Working --------- #
+pyrogram==2.0.106
+TgCrypto
+pyromod==1.5
+motor==2.5.1
+# --- For-Database ------------ #
+pymongo<4
+dnspython
+# --- For-Web-Response ------- #
+aiohttp
+# --For-UPI-QR-Payments ------ #
+segno
